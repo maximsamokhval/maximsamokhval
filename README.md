@@ -4,7 +4,7 @@
 
 Допомагаю компаніям розвʼязувати складні ERP-інтеграції, будувати контури консолідації даних та усувати критичні вузькі місця у високонавантажених базах даних і продакшен-інфраструктурі.
 
-[LinkedIn](https://www.linkedin.com/in/maximsamokhval/) · [Telegram (@i_samokhval)](https://t.me/i_samokhval) · [Telegram-канал](https://t.me/+ZDmy_3OgSfswMDJi) · [maxim.samokhval@gmail.com](mailto:maxim.samokhval@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maximsamokhval/) · [Telegram (@i_samokhval)](https://t.me/i_samokhval) · [Telegram-канал](https://t.me/+ZDmy_3OgSfswMDJi) · [Подкаст](https://t.me/samokhval_podcast) · [maxim.samokhval@gmail.com](mailto:maxim.samokhval@gmail.com)
 
 ---
 
@@ -29,14 +29,6 @@
 - **Ізоляція відмов** — асинхронні межі, ідемпотентність, `DLQ` та міграції `Expand–Contract` замість крихкої звʼязності.
 - **Прозорі компроміси** — явна фіксація архітектурних рішень (`ADR`/`ATAM`) і балансування надійності через SLI/SLO та Error Budget.
 
-### Вибрані публічні репозиторії
-
-- [HTTPtoAMQPBridgeMiddleware](https://github.com/maximsamokhval/HTTPtoAMQPBridgeMiddleware) — production-ready Python middleware для асинхронної інтеграції RabbitMQ (AMQP) з HTTP-сервісами (1С, ERP, legacy).
-- [bsl-atlas](https://github.com/maximsamokhval/bsl-atlas) — MCP-сервер для 1С/BSL: векторний пошук, структурний індекс і граф викликів.
-- [archiDocs](https://github.com/maximsamokhval/archiDocs) — довідник і матеріали для архітектурного опису систем.
-- [audit-checklist](https://github.com/maximsamokhval/audit-checklist) — чеклісти, SQL/CLI-скрипти й runbook-и для аудиту та налаштування 1С, MS SQL, PostgreSQL, Windows і Linux.
-- [Automation-Community](https://github.com/maximsamokhval/Automation-Community) — репозиторій спільноти інженерів автоматизації.
-
 ### Як можу допомогти
 
 - **Second Opinion** — незалежний розбір телеметрії, конфігурацій або архітектури перед релізом чи масштабуванням.
@@ -45,4 +37,4 @@
 
 ---
 
-[maxim.samokhval@gmail.com](mailto:maxim.samokhval@gmail.com) · [Telegram (@i_samokhval)](https://t.me/i_samokhval) · [Telegram-канал](https://t.me/+ZDmy_3OgSfswMDJi) · [LinkedIn](https://www.linkedin.com/in/maximsamokhval/)
+[maxim.samokhval@gmail.com](mailto:maxim.samokhval@gmail.com) · [Telegram (@i_samokhval)](https://t.me/i_samokhval) · [Telegram-канал](https://t.me/+ZDmy_3OgSfswMDJi) · [Подкаст](https://t.me/samokhval_podcast) · [LinkedIn](https://www.linkedin.com/in/maximsamokhval/)
